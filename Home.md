@@ -1,3 +1,3 @@
 1. [Markdown](markdown)
-2. [HTML](HTML)
-3. [CSS](CSS)
+2. [HTML](html)
+3. [CSS](css)
