@@ -28,7 +28,7 @@
 
 [連結](http://example.com)
 
-![圖](Icon-pictures.png "icon")
+![圖](https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg "icon")
 
 > Markdown使用電郵用字元「>」來引用。
 
