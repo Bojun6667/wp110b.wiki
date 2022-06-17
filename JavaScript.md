@@ -29,13 +29,12 @@
 ```
 [JavaScript可以改變HTML內容](https://www.w3schools.com/js/tryit.asp?filename=tryjs_intro_inner_html)
 ***
-
+## JavaScript 關鍵字
 JavaScript 語句通常以關鍵字開頭， 以標識要執行的 JavaScript 操作。
 
-我們的[保留字參考](https://www.w3schools.com/js/js_reserved.asp)列出了所有 JavaScript 關鍵字。
+我們的**保留字參考**列出了所有 JavaScript 關鍵字。
 
 以下是您將在本教程中學習的一些關鍵字的列表：
-
 <html>
 <body>
 <!--StartFragment-->
@@ -55,3 +54,53 @@ try | 對語句塊實施錯誤處理
 <!--EndFragment-->
 </body>
 </html>
+***
+##　DOM 動畫
+```
+<!DOCTYPE html>
+<html>
+<style>
+#container {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  background: yellow;
+}
+#animate {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  background-color: red;
+}
+</style>
+<body>
+
+<p><button onclick="myMove()">Click Me</button></p> 
+
+<div id ="container">
+  <div id ="animate"></div>
+</div>
+
+<script>
+function myMove() {
+  let id = null;
+  const elem = document.getElementById("animate");   
+  let pos = 0;
+  clearInterval(id);
+  id = setInterval(frame, 5);
+  function frame() {
+    if (pos == 350) {
+      clearInterval(id);
+    } else {
+      pos++; 
+      elem.style.top = pos + "px"; 
+      elem.style.left = pos + "px"; 
+    }
+  }
+}
+</script>
+
+</body>
+</html>
+```
+[DOM動畫](https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_animate_3)
