@@ -56,6 +56,7 @@ try | 對語句塊實施錯誤處理
 </html>
 ***
 ##　DOM 動畫
+
 ```
 <!DOCTYPE html>
 <html>
