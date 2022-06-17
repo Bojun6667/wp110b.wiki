@@ -15,7 +15,57 @@
 **HTML**可以嵌入如**JavaScript的手稿語言**，它們會影響**HTML**網頁的行為。網頁瀏覽器也可以參照**階層式樣式表**（CSS）來定義文字和其它元素的外觀與布局。維護**HTML**和**CSS**標準的組織**全球資訊網協會**（W3C)鼓勵人們使用CSS替代一些用於表現的**HTML**元素
 
 ---
-## HTML標題
+## HTML基礎
+
+### HTML 文檔
+所有 HTML 文檔都必須以文檔類型聲明開頭：`` <!DOCTYPE html> ``.
+
+HTML 文檔本身以 . 開頭`` <html> ``和結尾`` </html> ``。
+
+HTML 文檔的可見部分在`` <body> ``和之間`` </body> ``。
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>My First Heading</h1>
+
+<p>My first paragraph.</p>
+
+</body>
+</html>
+
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>My First Heading</h1>
+
+<p>My first paragraph.</p>
+
+</body>
+</html>
+```
+***
+### <!DOCTYPE> 聲明
+
+該`` <!DOCTYPE> ``聲明表示文檔類型，並幫助瀏覽器正確顯示網頁。
+
+它只能出現一次，在頁面頂部（在任何 HTML 標記之前）。
+
+`` <!DOCTYPE> ``聲明不區分大小寫。
+
+HTML5的`` <!DOCTYPE> ``聲明是：
+
+```
+<!DOCTYPE html>
+```
+***
+### HTML標題
+
+HTML 標題是用`` <h1> ``to`` <h6> ``標記定義的。
+
+`` <h1> ``定義最重要的標題。`` <h6> ``定義最不重要的標題： 
 <!DOCTYPE html>
 <html>
 <body>
@@ -29,7 +79,9 @@
 
 </body>
 </html>
-``<!DOCTYPE html>
+
+```
+<!DOCTYPE html>
 <html>
 <body>
 
@@ -41,8 +93,90 @@
 <h6>Heading 6</h6>
 
 </body>
-</html> ``
+</html> 
+```
+***
+### HTML 段落
 
+HTML 段落是用`` <p> ``標籤定義的：
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>This is a paragraph.</p>
+<p>This is another paragraph.</p>
+
+</body>
+</html>
+
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>This is a paragraph.</p>
+<p>This is another paragraph.</p>
+
+</body>
+</html>
+```
+***
+### HTML 鏈接
+HTML鏈接是用`` <a> ``標籤定義的：
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>HTML Links</h2>
+<p>HTML links are defined with the a tag:</p>
+
+<a href="https://www.w3schools.com">This is a link</a>
+
+</body>
+</html>
+
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>HTML Links</h2>
+<p>HTML links are defined with the a tag:</p>
+
+<a href="https://www.w3schools.com">This is a link</a>
+
+</body>
+</html>
+```
+***
+### HTML 圖像
+HTML 圖像是用`` <img> ``標籤定義的。
+
+源文件 ( src)、替代文本 ( alt)、 width和height作為屬性提供：
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>HTML Images</h2>
+<p>HTML images are defined with the img tag:</p>
+
+<img src="https://upload.cc/i1/2022/06/17/AsoXMw.png" alt="W3Schools.com" width="150" height="250">
+
+</body>
+</html>
+
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>HTML Images</h2>
+<p>HTML images are defined with the img tag:</p>
+
+<img src="https://upload.cc/i1/2022/06/17/AsoXMw.png" alt="W3Schools.com" width="150" height="250">
+
+</body>
+</html>
+```
 ---
-
 ![Alt text](https://upload.cc/i1/2022/06/17/AsoXMw.png)
